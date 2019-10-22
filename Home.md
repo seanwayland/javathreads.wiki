@@ -15,3 +15,5 @@ https://docs.oracle.com/javase/tutorial/uiswing/examples/components/ProgressBarD
 
 https://www.codementor.io/isaib.cicourel/swingworker-in-java-du1084lyl
 
+https://docs.oracle.com/javase/7/docs/api/javax/swing/SwingWorker.html
+

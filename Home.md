@@ -6,4 +6,9 @@ https://stackoverflow.com/questions/25646236/progress-bar-with-thread-java-swing
 
 https://docs.oracle.com/javase/tutorial/uiswing/examples/components/ProgressBarDemoProject/src/components/ProgressBarDemo.java
 
+https://stackoverflow.com/questions/15846121/java-add-parameter-to-class
+
+https://stackoverflow.com/questions/6850143/using-multiple-progress-bars-for-multiple-threads-without-jamming-the-gui
+
+
 
